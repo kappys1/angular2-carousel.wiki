@@ -1,4 +1,4 @@
-## Documentation
+### Inputs (Properties)
 
 | Parameter | Type | Default | Description |
 | ------ | ------ | ------ | ------ |
