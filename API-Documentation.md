@@ -75,7 +75,7 @@ example to use output event when slideTransitionEnd.
 After we initialize Carrousel we have its initialized instance in variable (like topCarousel variable in example above) with helpful methods and properties:
 
 ##### functions
-| Event | Description |
+| Method | Description |
 | ------ | ------ |
 | slideNext() | Function to move the carousel to next slide |
 | slidePrev() | Function to move the carousel to previous slide |
@@ -134,4 +134,20 @@ and you can call the `slideNext` function like `fooNextSlide`
 You can set your style in your component without problems
 #### [Preview](https://embed.plnkr.co/kGuXVLQBhqAO4KHLuMFV/)
 
+
+### Extra funcionalities 
+### AutoPlay
+
+#### Autoplay Parameters (Inputs)
+
+| Parameter | Type | Default | Description |
+| ------ | ------ | ------ | ------ |
+| autoPlay | boolean | false | carousel works alone |
+| delayAutoPlay | number | 3000 | time (ms) to change next slide with auto play |
+
+#### Autoplay Methods
+| Method | Description |
+| ------ | ------ |
+| autoPlayStart() | Start auto play mode |
+| autoPlayStop() | Stop auto play mode |
 
